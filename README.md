@@ -72,4 +72,4 @@ pip3 install pwntools
 # Acknowledgements
 • pwntools for friendly logging and utilities.
 
-• The rockyou.txt wordlist (commonly used for testing/education).
+• The rockyou.txt wordlist that is (commonly used for testing/education).
